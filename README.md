@@ -1,8 +1,10 @@
 # 🎵 QueueWar
 
-A shared music queue for parties. Everyone adds songs, everyone votes, and the top-voted song plays next.
+A shared music queue where everyone adds songs and votes on what plays next.
 
-**Live demo:** _add your Render link here_
+**Live demo:** https://queuewar.onrender.com
+
+> The demo runs on a free server, so the first load can take a while.
 
 ## Features
 - Create a room and share its 6-character code or a WhatsApp invite
