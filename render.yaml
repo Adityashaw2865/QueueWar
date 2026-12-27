@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: queuewar
+    runtime: node
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    envVars:
+      - key: YOUTUBE_API_KEY
+        sync: false

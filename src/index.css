@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme { --color-lime:#9bfd55; --color-ink:#080808; --font-display:"Bricolage Grotesque",sans-serif; --font-sans:Figtree,sans-serif; }
+html{scroll-behavior:smooth} body{background:var(--color-ink);color:#fff}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;letter-spacing:-.02em;line-height:1.08}
+h2{font-size:clamp(2rem,5vw,4.25rem)} em,.hl{color:var(--color-lime)}
+@keyframes marquee{to{transform:translateX(-50%)}}
